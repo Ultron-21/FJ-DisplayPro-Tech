@@ -1,0 +1,38 @@
+<svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1424"/>
+      <stop offset="1" stop-color="#1c2c47"/>
+    </linearGradient>
+    <linearGradient id="waterB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16233a"/>
+      <stop offset="1" stop-color="#0a1220"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#skyB)"/>
+  <polygon points="0,260 120,140 220,260" fill="#233350"/>
+  <polygon points="160,260 300,110 430,260" fill="#1a273f"/>
+  <polygon points="380,260 500,160 640,260" fill="#233350"/>
+  <circle cx="500" cy="90" r="30" fill="#3a4a68" opacity="0.6"/>
+  <rect x="0" y="260" width="640" height="220" fill="url(#waterB)"/>
+  <polygon points="0,260 120,320 220,260" fill="#1a253c" opacity="0.5"/>
+  <polygon points="160,260 300,340 430,260" fill="#141d31" opacity="0.5"/>
+  <polygon points="380,260 500,310 640,260" fill="#1a253c" opacity="0.5"/>
+
+  <!-- corruption lines -->
+  <g opacity="0.9">
+    <rect x="40" y="0" width="6" height="480" fill="#ff3d6a"/>
+    <rect x="70" y="0" width="3" height="480" fill="#2ee6ff"/>
+    <rect x="120" y="0" width="8" height="480" fill="#f4d13c"/>
+    <rect x="190" y="0" width="4" height="480" fill="#2ee6ff"/>
+    <rect x="230" y="0" width="10" height="480" fill="#ff3d6a"/>
+    <rect x="300" y="0" width="3" height="480" fill="#39ff8f"/>
+    <rect x="340" y="0" width="6" height="480" fill="#2ee6ff"/>
+    <rect x="410" y="0" width="4" height="480" fill="#f4d13c"/>
+    <rect x="470" y="0" width="9" height="480" fill="#ff3d6a"/>
+    <rect x="520" y="0" width="3" height="480" fill="#2ee6ff"/>
+    <rect x="560" y="0" width="7" height="480" fill="#39ff8f"/>
+    <rect x="600" y="0" width="5" height="480" fill="#ff3d6a"/>
+  </g>
+  <rect width="640" height="480" fill="#05070d" opacity="0.28"/>
+</svg>

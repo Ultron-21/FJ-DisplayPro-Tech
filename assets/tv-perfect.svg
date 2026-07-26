@@ -1,0 +1,33 @@
+<svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b7fd1"/>
+      <stop offset="0.55" stop-color="#3fb3ef"/>
+      <stop offset="1" stop-color="#bfe8ff"/>
+    </linearGradient>
+    <linearGradient id="waterA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2ea3dd"/>
+      <stop offset="1" stop-color="#0d5b96"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#skyA)"/>
+  <circle cx="500" cy="90" r="34" fill="#ffffff" opacity="0.9"/>
+  <polygon points="0,260 120,120 220,260" fill="#3a5a7c"/>
+  <polygon points="160,260 300,80 430,260" fill="#5a7a9c"/>
+  <polygon points="380,260 500,140 640,260" fill="#3a5a7c"/>
+  <polygon points="90,180 120,120 150,180" fill="#f2f6ff"/>
+  <polygon points="270,150 300,80 330,150" fill="#f2f6ff"/>
+  <polygon points="460,190 500,140 540,190" fill="#f2f6ff"/>
+  <polygon points="0,240 220,240 220,260 0,260" fill="#2f6b3e" opacity="0.85"/>
+  <polygon points="160,240 430,240 430,260 160,260" fill="#28632f" opacity="0.85"/>
+  <polygon points="380,240 640,240 640,260 380,260" fill="#2f6b3e" opacity="0.85"/>
+  <rect x="0" y="260" width="640" height="220" fill="url(#waterA)"/>
+  <polygon points="0,260 120,340 220,260" fill="#3a5a7c" opacity="0.45"/>
+  <polygon points="160,260 300,380 430,260" fill="#5a7a9c" opacity="0.4"/>
+  <polygon points="380,260 500,350 640,260" fill="#3a5a7c" opacity="0.45"/>
+  <g opacity="0.5">
+    <rect x="0" y="270" width="640" height="4" fill="#dff3ff"/>
+    <rect x="0" y="300" width="640" height="3" fill="#dff3ff"/>
+    <rect x="0" y="340" width="640" height="3" fill="#dff3ff"/>
+  </g>
+</svg>
